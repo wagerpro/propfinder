@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NBA Betting Helper - Free Stats Tool</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>🏀 NBA Betting Helper</h1>
+      <p>Free stats: Last 5, H2H, without injured, team DvP</p>
+    </header>
+
+    <!-- PLAYER SECTION -->
+    <section id="player-section">
+      <h2>Player Stats Lookup</h2>
+      
+      <div class="input-group">
+        <input id="player-name-input" placeholder="Player name e.g. LeBron James" />
+        <button id="player-search-btn">Search Player</button>
+      </div>
+
+      <div id="player-info"></div>
+
+      <!-- LAST 5 GAMES (auto-loads after search) -->
+      <div id="player-last5"></div>
+
+      <!-- LAST 5 H2H -->
+      <h3>Last 5 H2H vs Opponent</h3>
+      <div class="input-group">
+        <input id="h2h-opponent-input" placeholder="Opponent team e.g. BOS, LAL" />
+        <button id="h2h-btn">Get H2H</button>
+      </div>
+      <div id="player-h2h"></div>
+
+      <!-- GAMES WITHOUT TEAMMATE -->
+      <h3>Last 5 Games Without Teammate</h3>
+      <div class="input-group">
+        <input id="excluded-player-input" placeholder="Teammate e.g. Anthony Davis" />
+        <button id="no-injured-btn">Get Games w/o Teammate</button>
+      </div>
+      <div id="player-no-injured"></div>
+    </section>
+
+    <!-- TEAM DvP SECTION -->
+    <section id="team-section">
+      <h2>Team Defense vs Position</h2>
+      <div class="input-group">
+        <input id="team-abbrev-input" placeholder="Team e.g. BOS" />
+        <select id="position-select">
+          <option value="PG">Point Guard (PG)</option>
+          <option value="SG">Shooting Guard (SG)</option>
+          <option value="SF">Small Forward (SF)</option>
+          <option value="PF">Power Forward (PF)</option>
+          <option value="C">Center (C)</option>
+        </select>
+        <button id="dvpp-btn">Get DvP Stats</button>
+      </div>
+      <div id="dvpp-result"></div>
+      <small>Add real data to <code>dvpp.json</code> for more teams</small>
+    </section>
+
+    <footer>
+      <p>Powered by <a href="https://www.balldontlie.io" target="_blank">balldontlie.io</a> | Free & Open Source</p>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
